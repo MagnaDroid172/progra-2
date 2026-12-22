@@ -1,0 +1,5 @@
+
+#1 Mateo Guillen (lista 11) | a=27 b=27 c=12 niveles=6 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=pendiente 2=pendiente 3=pendiente 4=pendiente 5=pendiente | 3.0 de 10
+#2 Mateo Guillen (lista 11) | a=27 b=27 c=12 niveles=6 postorden=Hugo pasos=3 | analisis 6 de 6
+#3 Mateo Guillen (lista 11) | a=27 b=27 c=12 niveles=6 postorden=Hugo pasos=3 | analisis 6 de 6
+#4 Mateo Guillen (lista 11) | a=27 b=27 c=12 niveles=6 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
